@@ -1,0 +1,10 @@
+[Interface]
+Address = 10.8.0.2/32
+PrivateKey = CLE_PRIVEE_B
+
+[Peer]
+PublicKey = CLE_PUBLIQUE_A
+PresharedKey = PSK_COMMUNE
+Endpoint = ADRESSE_JOIGNABLE_A:51820
+AllowedIPs = 10.8.0.1/32
+PersistentKeepalive = 25

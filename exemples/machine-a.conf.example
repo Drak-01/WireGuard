@@ -1,0 +1,9 @@
+[Interface]
+Address = 10.8.0.1/32
+ListenPort = 51820
+PrivateKey = CLE_PRIVEE_A
+
+[Peer]
+PublicKey = CLE_PUBLIQUE_B
+PresharedKey = PSK_COMMUNE
+AllowedIPs = 10.8.0.2/32
